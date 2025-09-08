@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" version="27.1.5">
+  <diagram name="Página-1" id="s5i3F6pqjKY3kUhsnH9V">
+    <mxGraphModel dx="1426" dy="3123" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SgGz_JbdgybGIc2vjChw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="UWgujqZE_27xlkhq76UJ-1" target="SgGz_JbdgybGIc2vjChw-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UWgujqZE_27xlkhq76UJ-1" value="Inicio" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="-2290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SgGz_JbdgybGIc2vjChw-1" target="SgGz_JbdgybGIc2vjChw-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-1" value="Usuario acessa serviços" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="-2200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SgGz_JbdgybGIc2vjChw-2" target="SgGz_JbdgybGIc2vjChw-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-2" value="Escolhe serviço" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="-2110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SgGz_JbdgybGIc2vjChw-11" target="SgGz_JbdgybGIc2vjChw-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-11" value="Preencher formulário com o pedido" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="-2010" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SgGz_JbdgybGIc2vjChw-15" target="SgGz_JbdgybGIc2vjChw-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-15" value="Confirma solicitação" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="-1920" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SgGz_JbdgybGIc2vjChw-17" target="SgGz_JbdgybGIc2vjChw-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-17" value="&lt;div&gt;Recebe confirmação por e-mail ou WhatsApp&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="-1830" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SgGz_JbdgybGIc2vjChw-19" value="Fim" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="-1740" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
